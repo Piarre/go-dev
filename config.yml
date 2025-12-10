@@ -1,0 +1,10 @@
+project_name: "Mon Projet Dev"
+
+services:
+  - name: "Service Auth"
+    command: "sleep 10 && echo 'Auth Service Started'"
+    dir: "./"
+
+  - name: "Service API"
+    command: "bun install && bun run dev"
+    dir: "./tests/api1"
